@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lan="es">
+    <head>
+        <meta charset="utf-8"/>
+        <meta name="viewport" content="width=device-width,initial-scale=1"/>
+        <title>Login | CRUD JWT</title>
+        <link rel="styesheet" href="styles.css"/>
+    </head>
+    <body>
+        <main class="auth">
+            <section class="card">
+                <h1>Iniciar sesion</h1>
+                <p class="muted">Accede para crear, editar o eliminar tareas.</p>
+
+                <form id="loginForm" class="form">
+                    <label>Email</label>
+                    <input id="email" type="email" required placeholder="correo@ejemplo.com" />
+
+                    <label>Contraseña</label>
+                    <input id="password" type="password" required placeholder="········"/>
+
+                    <button class="btn" type="submit">Entrar</button>
+                </form>
+
+                <hr class="sep" />
+
+                <h2>Registro rapido</h2>
+                <form id="registerForm" class="form">
+                    <label>Nombre</label>
+                    <input id="name" type="text" required placeholder="Tu nombre" />
+
+                    <label>Email</label>
+                    <input id="regEmail" type="email" required placeholder="correo@ejemplo.com" />
+
+                    <label>Contraseña</label>
+                    <input id="regPassword" type="password" required placeholder="Minimo 6 caracteres" />
+
+                    <button class="btn secondary" type="submit">Crear cuenta</button>
+                </form>
+
+                <p id="msg" class="msg"></p>
+            </section>
+        </main>
+
+        <script src="app.js"></script>
+    </body>
+</html>

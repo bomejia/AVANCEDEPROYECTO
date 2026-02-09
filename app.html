@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Mis tareas | CRUD JWT</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="brand">CRUD + JWT + MYSQL</div>
+      <button id="logoutBtn" class="btn small">Cerrar sesion</button>
+    </header>
+
+    <main class="container">
+      <section class="panel">
+        <h1>Tareas</h1>
+        <p class="muted">Leer es publico. Crear/editar/eliminar requiere login</p>
+
+        <form id="taskForm" class="row">
+          <input
+            id="taskTitle"
+            type="text"
+            required
+            placeholder="Nueva tarea..."
+          />
+          <button class="btn" type="submit">Agregar</button>
+        </form>
+
+        <ul id="taskList" class="list"></ul>
+
+        <p id="msg" class="msg"></p>
+      </section>
+    </main>
+
+    <script src="app.js"></script>
+  </body>
+</html>
